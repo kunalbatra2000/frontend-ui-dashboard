@@ -1,16 +1,116 @@
-# React + Vite
+# Frontend Developer – React Test Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+This project is a frontend implementation of the **Purity UI Dashboard** based on the provided Figma designs.  
+It includes a **Dashboard** and **Profile** page with full responsiveness and interactive UI elements as required.
 
-Currently, two official plugins are available:
+The focus of this assignment is on:
+- Accurate UI behavior
+- Component reusability
+- State-driven interactions
+- Clean and maintainable React code
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠 Tech Stack
+- **React** (Vite)
+- **JavaScript (ES6+)**
+- **Tailwind CSS**
+- **React Router DOM**
+- **React Hooks (useState)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Dashboard
+- Responsive sidebar with active navigation state
+- Summary statistic cards (Today’s Money, Users, New Clients)
+- Interactive tabs (Overview / Teams / Projects)
+- Projects section with image cards rendered dynamically
+- Action buttons (View Project / Create New Project)
+
+### Profile
+- Profile banner and user info card
+- Platform settings with toggle switches
+- Profile information card
+- Responsive layout for mobile, tablet, and desktop
+
+---
+
+## 📂 Project Structure
+# Frontend Developer – React Test Assignment
+
+## 📌 Overview
+This project is a frontend implementation of the **Purity UI Dashboard** based on the provided Figma designs.  
+It includes a **Dashboard** and **Profile** page with full responsiveness and interactive UI elements as required.
+
+The focus of this assignment is on:
+- Accurate UI behavior
+- Component reusability
+- State-driven interactions
+- Clean and maintainable React code
+
+---
+
+## 🛠 Tech Stack
+- **React** (Vite)
+- **JavaScript (ES6+)**
+- **Tailwind CSS**
+- **React Router DOM**
+- **React Hooks (useState)**
+
+---
+
+## ✨ Features Implemented
+
+### Dashboard
+- Responsive sidebar with active navigation state
+- Summary statistic cards (Today’s Money, Users, New Clients)
+- Interactive tabs (Overview / Teams / Projects)
+- Projects section with image cards rendered dynamically
+- Action buttons (View Project / Create New Project)
+
+### Profile
+- Profile banner and user info card
+- Platform settings with toggle switches
+- Profile information card
+- Responsive layout for mobile, tablet, and desktop
+
+---
+
+## 📂 Project Structure
+src/
+├── components/
+├── pages/
+├── data/
+├── App.jsx
+├── main.jsx
+├── index.css
+
+---
+
+## ▶️ Setup Instructions
+
+### 1. Clone the repository
+```bash
+git clone <your-github-repo-url>
+2. Install dependencies
+npm install
+3. Run the project
+npm run dev
+
+The application will be available at:
+http://localhost:5173
+
+Assumptions & Notes
+
+No backend integration was required for this assignment
+
+All data is mocked using static JSON files
+
+Button actions are handled via alerts or console logs
+
+Styling focuses on visual alignment and UI behavior rather than pixel-perfect accuracy
+
+Priority was given to making all interactive-looking elements functional
